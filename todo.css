@@ -1,0 +1,50 @@
+.form {
+  margin: 20px auto;
+  width: fit-content;
+  padding: 20px;
+  background-color: #eee;
+  border-radius: 6px;
+}
+.input {
+  padding: 5px 10px;
+  outline: none;
+  border: none;
+  border-radius: 4px;
+  margin-right: 10px;
+}
+.add {
+  padding: 5px 10px;
+  cursor: pointer;
+  background-color: red;
+  border: none;
+  border-radius: 4px;
+  color: white;
+}
+.tasks {
+  background-color: #eee;
+  padding: 15px;
+  border-radius: 6px;
+  width: 280px;
+  margin: 0 auto;
+  cursor: pointer;
+}
+.task {
+  padding: 10px;
+  border-radius: 6px;
+  background-color: white;
+  margin: 10px 0;
+  display: flex;
+  justify-content: space-between;
+}
+.done {
+  opacity: 0.5;
+}
+.task span {
+  font-size: 12px;
+  padding: 2px 5px;
+  cursor: pointer;
+  background-color: red;
+  border: none;
+  border-radius: 4px;
+  color: white;
+}
